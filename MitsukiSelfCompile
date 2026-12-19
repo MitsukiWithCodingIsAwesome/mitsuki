@@ -1,0 +1,25 @@
+To Run Mitsuki,
+    !Source Code! is read from -program.mits-.
+    !Lines! are split !Source Code! by new line.
+
+    For each !Line! in !Lines!,
+        If !Line! is -Miitsuuuki-,
+            Print -Finished running program!-.
+
+        If !Line! starts with -Print -,
+            !Message! is text between - and - in !Line!.
+            Print !Message!.
+
+        If !Line! starts with -Repeat -,
+            !Count! is text between Repeat  and  times in !Line!.
+            Repeat !Count! times,
+                Print -Repeating action!-.
+
+        If !Line! starts with -!-,
+            !Var Name! is text between ! and ! in !Line!.
+            !Value! is text after  is  in !Line!.
+            Save !Value! into variable !Var Name!.
+
+Do Run Mitsuki.
+
+Miitsuuuki
